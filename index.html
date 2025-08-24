@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wedding Planner</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>💍 Wedding Planner</h1>
+    <p>Stay organized and stress-free for your big day!</p>
+  </header>
+
+  <!-- Checklist -->
+  <section id="checklist">
+    <h2>Wedding To-Do List</h2>
+    <input type="text" id="taskInput" placeholder="Add a new task">
+    <button id="addTaskBtn">Add</button>
+    <ul id="taskList"></ul>
+  </section>
+
+  <!-- Budget -->
+  <section id="budget">
+    <h2>Budget Tracker</h2>
+    <input type="number" id="expenseAmount" placeholder="Amount ($)">
+    <input type="text" id="expenseName" placeholder="Expense name">
+    <button id="addExpenseBtn">Add Expense</button>
+    <ul id="expenseList"></ul>
+    <p><strong>Total:</strong> $<span id="total">0</span></p>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Roboto&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<h2><i class="fa-regular fa-square-check"></i> Wedding To-Do List</h2>
+<h2><i class="fa-solid fa-dollar-sign"></i> Budget Tracker</h2>
+<!-- Guest List -->
+<section id="guestListSection">
+  <h2><i class="fa-solid fa-users"></i> Guest List</h2>
+  <input type="text" id="guestName" placeholder="Guest Name">
+  <input type="email" id="guestEmail" placeholder="Guest Email">
+  <button id="addGuestBtn">Add Guest</button>
+  <ul id="guestList"></ul>
+</section>
+<!-- Vendor Directory -->
+<section id="vendorSection">
+  <h2><i class="fa-solid fa-briefcase"></i> Vendor Directory</h2>
+  <input type="text" id="vendorName" placeholder="Vendor Name">
+  <input type="text" id="vendorType" placeholder="Type (e.g., Photographer)">
+  <input type="text" id="vendorContact" placeholder="Contact Info">
+  <button id="addVendorBtn">Add Vendor</button>
+  <ul id="vendorList"></ul>
+</section>
+<!-- User Authentication -->
+<section id="authSection">
+  <h2><i class="fa-solid fa-user"></i> Sign Up / Login</h2>
+  <input type="text" id="username" placeholder="Username">
+  <input type="password" id="password" placeholder="Password">
+  <button id="signupBtn">Sign Up</button>
+  <button id="loginBtn">Login</button>
+  <p id="authMessage" style="color:red;"></p>
+</section>
+<!-- Print Planner Data -->
+<section id="printSection">
+  <button id="printBtn"><i class="fa-solid fa-print"></i> Print Planner</button>
+</section>
